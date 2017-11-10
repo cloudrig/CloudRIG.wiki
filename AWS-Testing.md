@@ -12,7 +12,10 @@ If it's merged into the main branch I'll set up a testing account for you.
 
 ## Setting up a test account
 
-1. Make an AWS account with the suffix ```cloudrig``` for your email (works with gmail) - e.g. user```+cloudrig```@gmail.com
+1. Make an AWS account with the suffix ```cloudrig``` for your email (works with gmail) - e.g. user```+cloudrig```@gmail.com 
+
+_This means that you can have the same Gmail account but set up a unique AWS account - Gmail routes <email>+cloudrig@gmail.com to <email>@gmail.com_
+
 2. Complete billing and verification set up
 3. Contact me on the Parsec Discord (javagoogles)
 4. I'll attempt to add you to my AWS Organisation (which is a very VERY, VERY VERY! flakey service, so bear with me)
